@@ -36,11 +36,11 @@ The Experiments tab can be linked directly with `/work?tab=experiments`. The for
 
 The build also emits `dist/404.html` so Vercel can serve the app's recovery page for unknown URLs with a 404 response, following its [custom 404 guidance](https://vercel.com/kb/guide/custom-404-page). Below-the-fold photos load lazily; the main portrait loads eagerly. Dialogs render outside the app root and make background content inert until closed.
 
-The Now section fetches sources independently. Failed requests and sources marked stale show unavailable states; there is no sample activity fallback. It is hidden on small screens.
+The Now section fetches sources independently. Cached sources retain their original timestamps. Coding snapshots from before the current seven-day UTC window show “Data unavailable” instead of a misleading zero; recent idle snapshots still show zero minutes. There is no sample activity fallback. The section is hidden on small screens.
 
 ## Resume
 
-`public/resume.pdf` is the public download. `src/data/Resume_EthanQiu_Portfolio.pdf` is the copy used by the earlier terminal components. Both currently contain the August 2026 resume. Replace both and update the dated labels when publishing a newer version; the page includes work researched after that snapshot.
+`public/resume.pdf` is the public download. `src/data/Resume_EthanQiu_Portfolio.pdf` is the copy used by the earlier terminal components. Both currently contain the November 2026 resume. Replace both and update the dated labels when publishing a newer version.
 
 ## Supporting material
 

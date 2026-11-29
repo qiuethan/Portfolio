@@ -92,7 +92,7 @@ const AgentView: React.FC = () => (
       are what most agents need.
       <ul>
         <li>
-          <a href={RESUME}>resume.pdf</a> — August 2026 resume snapshot; the sections below include newer work
+          <a href={RESUME}>resume.pdf</a> — November 2026 resume
         </li>
         <li>
           <a href="/llms.txt">/llms.txt</a> — site overview and entry points

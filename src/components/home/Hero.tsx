@@ -192,7 +192,7 @@ const Hero: React.FC = () => {
           CS at UofT, class of 2028. Previously General Dynamics and UofT Blueprint.
         </p>
         <div className="cta-row">
-          <PrimaryBtn href="/resume.pdf" target="_blank" rel="noopener">Resume · Aug 2026</PrimaryBtn>
+          <PrimaryBtn href="/resume.pdf" target="_blank" rel="noopener">Resume · Nov 2026</PrimaryBtn>
           <GhostBtn href={portfolioData.contact.github} target="_blank" rel="noopener">GitHub</GhostBtn>
           <GhostBtn href={portfolioData.contact.linkedin} target="_blank" rel="noopener">LinkedIn</GhostBtn>
         </div>

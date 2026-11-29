@@ -10,7 +10,7 @@
 - [All work](https://ethanqiu.ca/work): complete project library
 - [Experiments](https://ethanqiu.ca/work?tab=experiments): Thea, Minecraft-Harness, Idea Factory, and archctl
 - [Structured portfolio](https://ethanqiu.ca/?view=agent): experience, projects, experiments, and skills (JavaScript required)
-- [Resume (PDF)](https://ethanqiu.ca/resume.pdf): August 2026 snapshot; newer work appears on the portfolio
+- [Resume (PDF)](https://ethanqiu.ca/resume.pdf): November 2026 resume
 - [GitHub](https://github.com/qiuethan): source for the projects below
 - [LinkedIn](https://linkedin.com/in/qiu-ethan): experience and background
 

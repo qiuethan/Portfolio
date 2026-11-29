@@ -783,15 +783,19 @@ function formatCodingTime(seconds: number): string {
 function buildCoding(data: NowData): CodingView {
   const coding = data.activity?.coding;
   if (!coding || coding.source !== 'activitywatch') return null;
+  // A snapshot collected before this week's UTC window contains no evidence
+  // about this week. Its rolled-forward zero must not look like measured time.
+  const weekStart = Date.parse(new Date().toISOString().slice(0, 10)) - 6 * 86400000;
+  const available = Number.isFinite(Date.parse(coding.fetched_at)) && Date.parse(coding.fetched_at) >= weekStart;
   const active = data.projects.filter((p) => p.recently_active);
   return {
-    total: formatCodingTime(coding.total_seconds),
+    total: available ? formatCodingTime(coding.total_seconds) : 'Data unavailable',
     fetchedAt: coding.fetched_at,
-    stale: coding.stale || Date.now() - Date.parse(coding.fetched_at) > 2 * 60 * 60 * 1000,
+    stale: !available || coding.stale || Date.now() - Date.parse(coding.fetched_at) > 2 * 60 * 60 * 1000,
     projects: active.filter((p) => !p.private).slice(0, 4)
       .map((p) => ({ name: p.full_name ?? p.name ?? 'Repo', url: p.url })),
     privateCount: active.filter((p) => p.private).length,
-    apps: coding.apps.map((app) => ({
+    apps: (available ? coding.apps : []).map((app) => ({
       name: app.name,
       pct: coding.total_seconds > 0 ? (app.seconds / coding.total_seconds) * 100 : 0,
       time: formatCodingTime(app.seconds),
@@ -1114,7 +1118,7 @@ const NowSection: React.FC = () => {
                   </div>
                 </>
               )}
-              <p className="sub">Active apps</p>
+              {coding.apps.length > 0 && <p className="sub">Active apps</p>}
               {coding.apps.map((l) => (
                 <div className="lang" key={l.name}>
                   <div className="lang-head">
