@@ -11,7 +11,7 @@ function selectById<T extends { id: string }>(items: T[], ids: string[]): T[] {
 }
 
 export const currentRoles = selectById(experience, ['shopify', 'utmist-vp']);
-export const currentProjects = selectById(projects, ['misty', 'mist', 'utmist']);
+export const currentProjects = selectById(projects, ['misty', 'rain', 'utmist']);
 export const selectedProjects = selectById(projects, [
   'canopy',
   'chatgpu',

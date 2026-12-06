@@ -19,7 +19,7 @@
 - Shopify: Software Engineer Intern on the Products & Pricing team (Apr 2026–Present)
 - UTMIST: VP Infrastructure (Jul 2026–Present)
 - Misty: UTMIST internal operations, member verification, and meeting transcription
-- Mist: shared GPU compute infrastructure
+- Rain: Mist’s successor, with Misty member verification, managed SSH access, and Slurm compute jobs
 - UTMIST Website: events, recruitment, publishing, and member access
 
 ## Selected work

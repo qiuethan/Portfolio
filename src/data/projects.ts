@@ -51,6 +51,32 @@ export const projects: Project[] = [
     "imageFit": "contain"
   },
   {
+    "id": "rain",
+    "name": "Rain",
+    "description": "Mist’s successor: helping UTMIST members get onto shared compute and run jobs with Slurm.",
+    "details": "Rain succeeds Mist as UTMIST’s shared compute platform, connecting Misty member verification to Linux accounts, managed SSH keys, and Slurm jobs. My work spans member onboarding and offboarding, resource isolation, and deployment workflows.",
+    "tech": [
+      "Python",
+      "FastAPI",
+      "Slurm",
+      "Tailscale",
+      "OpenSSH",
+      "Linux"
+    ],
+    "github": "https://github.com/UTMIST/Rain",
+    "live": "https://compute.utmist.ca/",
+    "linkLabel": "View compute guide",
+    "award": "UTMIST · Shared compute",
+    "highlights": [
+      "Connected Misty registration to managed SSH keys and onboarding through Tailscale machine sharing.",
+      "Implemented guarded member offboarding and Slurm CPU, memory, and GPU isolation.",
+      "Built the public setup guide and automated Vercel previews for tested pull requests."
+    ],
+    "image": "/img/projects/rain.png",
+    "imageAlt": "Rain’s public UTMIST compute guide with member setup and SSH access instructions",
+    "imageFit": "contain"
+  },
+  {
     "id": "cybermetrics",
     "name": "Cybermetrics",
     "description": "Baseball lineup analysis, with recommendations built around the weaknesses of the team you actually have.",
@@ -447,8 +473,8 @@ export const projects: Project[] = [
   {
     "id": "mist",
     "name": "Mist",
-    "description": "A first step toward making shared GPU compute easier to use.",
-    "details": "An in-progress UTMIST compute project. My prototype is a Go and Redis job runner for a bounded local NVIDIA benchmark, with a web interface for results.",
+    "description": "An early UTMIST shared-compute prototype, succeeded by Rain.",
+    "details": "The earlier UTMIST compute project, now succeeded by Rain. My prototype was a Go and Redis job runner for a bounded local NVIDIA benchmark, with a web interface for results.",
     "tech": [
       "Go",
       "Redis",
@@ -457,7 +483,7 @@ export const projects: Project[] = [
       "NVIDIA"
     ],
     "github": "https://github.com/UTMIST/Mist",
-    "award": "In progress · GPU compute",
+    "award": "Earlier prototype · Succeeded by Rain",
     "highlights": [
       "Added hardware detection, job handling, timing, and numerical result verification.",
       "Bounded benchmark inputs and runtime, with a container-based runner."

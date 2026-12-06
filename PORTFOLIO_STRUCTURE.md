@@ -26,7 +26,7 @@ Update shared data instead of duplicating project or role descriptions in compon
 | `glass/SiteNav.tsx` | Navigation and resume link |
 | `home/Hero.tsx` | Introduction, portrait, and primary links |
 | `home/NowSection.tsx` | Activity, contribution calendar, coding time, and status |
-| `home/CurrentWorkSection.tsx` | Shopify and VP Infrastructure, plus Misty, Mist, and UTMIST Website |
+| `home/CurrentWorkSection.tsx` | Shopify and VP Infrastructure, plus Misty, Rain (Mist’s successor), and UTMIST Website |
 | `home/WorkSection.tsx` | Six selected projects and the Browse all work link |
 | `home/WorkVisual.tsx` | Abstract graphics for entries without screenshots |
 | `home/ExperienceSection.tsx` | Featured past roles, excluding the current roles |

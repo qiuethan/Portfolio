@@ -46,7 +46,7 @@ test('direct links find later pages and experiments, and invalid IDs keep the li
   await page.goto('/work?project=mist&view=human');
   await expect(page.getByRole('dialog', { name: 'Mist', exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Close', exact: true }).click();
-  await expect(page.getByText('Page 3 of 3')).toBeVisible();
+  await expect(page.getByText('Page 4 of 4')).toBeVisible();
   await expect(page.getByRole('button', { name: 'Read about Mist', exact: true })).toBeVisible();
   await page.goto('/work?project=archctl&view=human');
   await expect(page.getByRole('dialog', { name: 'archctl', exact: true })).toBeVisible();
@@ -54,7 +54,7 @@ test('direct links find later pages and experiments, and invalid IDs keep the li
   await expect(page.getByRole('tab', { name: /Experiments/ })).toHaveAttribute('aria-selected', 'true');
   await page.goto('/work?project=not-a-project&page=garbage&view=human');
   await expect(page.getByRole('dialog')).toHaveCount(0);
-  await expect(page.getByText('Page 1 of 3')).toBeVisible();
+  await expect(page.getByText('Page 1 of 4')).toBeVisible();
 });
 
 test('stale facts are labeled and an unavailable feed does not remove the approved tracker', async ({ page }) => {

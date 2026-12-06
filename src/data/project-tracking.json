@@ -9,8 +9,14 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
+      "stage": "paused",
+      "focus": "The earlier compute prototype; development continues in Rain.",
+      "milestones": []
+    },
+    "rain": {
+      "repo": "UTMIST/Rain",
       "stage": "building",
-      "focus": "Building UTMIST’s computing infrastructure.",
+      "focus": "Member access and isolated Slurm jobs for UTMIST’s shared compute platform, succeeding Mist.",
       "milestones": []
     },
     "utmist": {
